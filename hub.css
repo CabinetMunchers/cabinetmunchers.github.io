@@ -129,6 +129,28 @@ h1, h2, h3, p {
   color: var(--crimson-bright);
 }
 
+.subtext {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  margin-top: 16px;
+  font-family: var(--mono);
+  font-size: clamp(13px, 1.6vw, 17px);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.subtext::before {
+  content: "";
+  width: 22px;
+  height: 2px;
+  flex: 0 0 auto;
+  background: var(--crimson);
+}
+
 .lede {
   max-width: 680px;
   margin-top: 18px;
